@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 05/12/26
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,13 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="857" height="547" alt="Screenshot 2026-12-05 161339" src="https://github.com/user-attachments/assets/e642eebc-d3b2-4478-a2bc-db1a025e8244" />
+<img width="853" height="553" alt="Screenshot 2026-12-05 161408" src="https://github.com/user-attachments/assets/1dc993a7-975c-4867-81cd-729fff684c55" />
+<img width="847" height="546" alt="Screenshot 2026-12-05 161437" src="https://github.com/user-attachments/assets/5e12504b-6226-4a83-b6cb-4efb89fc6aaf" />
 
-### Name:
-### Register Number:
+
+### Name:Clarissa Dolie P
+### Register Number:26013031
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
